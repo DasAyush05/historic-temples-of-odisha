@@ -1,0 +1,186 @@
+body {
+    background-color: #f9f4ec;
+    font-family: Georgia, serif;
+    margin: 40px;
+    color: #2c2c2c;
+}
+
+h1 {
+    color: #8b0000;
+    text-align: center;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+h2 {
+    color: #5a2a00;
+    margin-top: 30px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+a {
+    color: #0047ab;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff4500;
+}
+
+ul {
+    font-size: 18px;
+}
+
+hr {
+    margin-top: 30px;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+    gap: 30px;
+}
+
+.section.reverse {
+    flex-direction: row-reverse;
+}
+
+.text {
+    width: 60%;
+}
+
+.image {
+    width: 40%;
+}
+
+.image img {
+    width: 67%;
+    border-radius: 6px;
+}
+.intro {
+    font-size: 19px;
+    text-align: center;
+    margin: 20px auto 40px;
+    max-width: 800px;
+}
+
+.temple-list {
+    display: flex;
+    justify-content: center;
+}
+
+.temple-card {
+    background-color: #fff8ef;
+    border: 1px solid #e0d2c0;
+    border-radius: 8px;
+    padding: 20px;
+    width: 350px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.temple-card h3 {
+    color: #7a1f00;
+}
+
+.temple-card p {
+    font-size: 17px;
+}
+.temple-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+.footer-text {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 30px;
+    color: #555;
+}
+body {
+    background-image: url("images/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.home {
+    background-image: url("images/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.content {
+    background-color: rgba(255, 248, 239, 0.9);
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+/* Tablets & small laptops */
+@media (max-width: 992px) {
+
+    .section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section.reverse {
+        flex-direction: column;
+    }
+
+    .text, .image {
+        width: 100%;
+    }
+
+    .image img {
+        max-width: 400px;
+        margin: auto;
+    }
+
+    .temple-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .temple-card {
+        width: 90%;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 576px) {
+
+    body {
+        margin: 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .image img {
+        max-width: 100%;
+    }
+
+    .content {
+        padding: 20px;
+    }
+}
+
